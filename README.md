@@ -1,50 +1,44 @@
-# Welcome to your Expo app 👋
+# 12-Minute Run Test
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile application for conducting the 12-minute run test (Cooper test) with real-time GPS tracking, voice guidance, and automatic VO₂max calculation.
 
-## Get started
+## Features
 
-1. Install dependencies
+- 🏃 **12-Minute Timer** - Accurate countdown timer for the test duration
+- 📍 **Real-time GPS Tracking** - Tracks your running distance with high precision
+- 🎯 **Distance Display** - Shows current distance in meters
+- ⏱️ **Pace Calculation** - Real-time pace display (min/km)
+- 🔊 **Voice Guidance** - Automated voice reminders at key moments:
+  - Minute-by-minute progress reports with distance and pace
+  - Custom reminders at specific time points
+  - Last 30 seconds warning
+  - Last 10 seconds countdown
+- 📊 **VO₂max Estimation** - Automatically calculates estimated maximal oxygen consumption based on distance
+- 🎵 **Audio Ducking** - Lowers background music volume during voice announcements
 
-   ```bash
-   npm install
-   ```
 
-2. Start the app
+## Download
 
-   ```bash
-   npx expo start
-   ```
+Get the latest APK from the [Releases](https://github.com/yourusername/12min-run-test/releases) page.
 
-In the output, you'll find options to open the app in a
+## Prerequisites
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Node.js (v16 or later)
+- npm or yarn
+- Expo CLI
+- Android device or emulator for testing
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Installation
 
 ```bash
-npm run reset-project
-```
+# Clone the repository
+git clone https://github.com/yourusername/12min-run-test.git
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+# Navigate to project directory
+cd 12min-run-test
 
-## Learn more
+# Install dependencies
+npm install
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Start the development server
+npx expo start: Chat with Expo users and ask questions.
