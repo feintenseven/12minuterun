@@ -28,17 +28,3 @@ Get the latest APK from the [Releases](https://github.com/feintenseven/12minuter
 - Expo CLI
 - Android device or emulator for testing
 
-## Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/12min-run-test.git
-
-# Navigate to project directory
-cd 12min-run-test
-
-# Install dependencies
-npm install
-
-# Start the development server
-npx expo start: Chat with Expo users and ask questions.
