@@ -28,3 +28,4 @@ Get the latest APK from the [Releases](https://github.com/feintenseven/12minuter
 - Expo CLI
 - Android device or emulator for testing
 
+<!-- Built with Vibe Coding -->
