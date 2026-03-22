@@ -19,7 +19,7 @@ A mobile application for conducting the 12-minute run test (Cooper test) with re
 
 ## Download
 
-Get the latest APK from the [Releases](https://github.com/yourusername/12min-run-test/releases) page.
+Get the latest APK from the [Releases](https://github.com/feintenseven/12minuterun/releases) page.
 
 ## Prerequisites
 
